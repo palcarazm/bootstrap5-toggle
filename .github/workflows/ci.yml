@@ -115,7 +115,7 @@ jobs:
       - name: Build project
         run: npm run build
       - name: Cypress run
-        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f
+        uses: cypress-io/github-action@ff1bfba8c015f37c569bbd298653c288a1914cb6
         with:
           browser: chrome
 

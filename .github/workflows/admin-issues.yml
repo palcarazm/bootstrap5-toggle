@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Comment in NEW issues
         #v5.0.0
-        uses: peter-evans/create-or-update-comment@e8674b075228eee787fea43ef493e45ece1004c9
+        uses: peter-evans/create-or-update-comment@ee1792e7f5fa94c6de14b15cce9615664734c35d
         if: github.event.action == 'opened'
         with:
           issue-number: ${{ github.event.issue.number }}
